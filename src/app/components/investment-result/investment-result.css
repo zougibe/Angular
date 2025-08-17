@@ -1,0 +1,64 @@
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+table {
+  width: 50%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #1f4037; /* Dark greenish background */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+thead {
+  background: linear-gradient(90deg, #11998e, #38ef7d); /* Gradient header */
+  color: #ffffff;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+thead th {
+  padding: 14px;
+  text-align: center;
+}
+
+tbody tr {
+  transition: background 0.3s ease;
+}
+
+tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+tbody tr:hover {
+  background: rgba(56, 239, 125, 0.15); /* Hover green effect */
+}
+
+tbody td {
+  padding: 12px;
+  text-align: center;
+  color: #e0ffe6; /* Soft greenish text */
+  font-size: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Currency values emphasized */
+tbody td:nth-child(2),
+tbody td:nth-child(3),
+tbody td:nth-child(4),
+tbody td:nth-child(5) {
+  font-weight: bold;
+  color: #38ef7d; /* Green highlight */
+}
+
+/* Rounded bottom corners */
+tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 12px;
+}
+tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 12px;
+}
